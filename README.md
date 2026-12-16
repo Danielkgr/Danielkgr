@@ -1,6 +1,8 @@
 # Daniel Glynn-Roe
 
-Lawyer in Melbourne.  I build and evaluate tools for legal work, with a focus on the source behind an answer, the cases it gets wrong, and where the data goes.
+**Dual-qualified lawyer and data scientist · AI Technical Engineer · Melbourne, Australia**
+
+I work as an AI Technical Engineer, delivering a tailored AI systems rollout across a national company.  I build and evaluate tools for legal work, with a focus on the source behind an answer, the cases it gets wrong, and where the data goes.
 
 [Portfolio site](https://danielkgr.github.io/)
 
