@@ -1,5 +1,7 @@
 <h1>
   <picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="assets/profile-mobile-dark.png">
+    <source media="(max-width: 543px)" srcset="assets/profile-mobile-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
     <img src="assets/profile-light.png" alt="Daniel Glynn-Roe" width="1320">
   </picture>
